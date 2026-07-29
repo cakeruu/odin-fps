@@ -1,0 +1,5 @@
+*.zip
+dist/
+client-dist/
+server-dist/
+*.exe

@@ -1,0 +1,13 @@
+{
+    "$schema": "https://raw.githubusercontent.com/DanielGavin/ols/master/misc/ols.schema.json",
+    "odin_root_override": "C:/ProgramData/odin",
+    "collections": [
+        {
+            "name": "shared",
+            "path": "."
+        }
+    ],
+    "enable_hover": true,
+    "enable_snippets": true,
+    "enable_document_symbols": true
+}
